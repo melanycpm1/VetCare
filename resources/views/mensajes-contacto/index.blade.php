@@ -11,7 +11,7 @@
     <p>Consultá y administrá las consultas enviadas por los usuarios.</p>
 </section>
 
-<section class="seccion-formulario">
+<section>
 
     @if (session('success'))
         <div class="mensaje-exito">
